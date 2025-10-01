@@ -1,0 +1,61 @@
+{
+  "term": "Spring",
+  "year": "2004",
+  "level": [
+    "Undergraduate"
+  ],
+  "topics": [
+    [
+      "Humanities",
+      "History",
+      "Medieval History"
+    ],
+    [
+      "Society",
+      "Women's Studies"
+    ],
+    [
+      "Humanities",
+      "Literature",
+      "Criticism"
+    ],
+    [
+      "Humanities",
+      "Literature",
+      "International Literature"
+    ]
+  ],
+  "legacy_uid": "c3c0a800-d0a2-3580-b70d-5072c0a0e87e",
+  "instructors": {
+    "content": [
+      "99e83131-7b8e-e6c8-5193-a34d7183293e"
+    ],
+    "website": "ocw-www"
+  },
+  "course_image": {
+    "content": "062e4962-91ee-e9a1-d93d-fa50dee21ab6",
+    "website": "21l-460-medieval-literature-medieval-women-writers-spring-2004"
+  },
+  "course_title": "Medieval Literature: Medieval Women Writers",
+  "hide_download": true,
+  "course_description": "This survey provides a general introduction to medieval European literature (from Late Antiquity to the Fifteenth Century) from the perspective of women writers from a variety of cultures, social backgrounds, and historical timeperiods.\u00a0Though much of the class will be devoted to exploring the evolution of a new literary tradition by and for women from its earliest emergence in the West, wider historical and cultural movements will also be addressed: the Fall of the Roman Empire, the growth of religious communities, the shift from orality to literacy, the culture of chivalry and courtly love, the emergence of scholasticism and universities, changes in devotional practices, the persecution of heretics, the rise of nationalism and class consciousness.\u00a0Authors will include some of the most famous women of the period: Hildegard of Bingen, Heloise of Paris, Marie de France, Christine de Pizan, Joan of Arc, Margery Kempe, along with many interesting and intriguing though lesser known figures.\n",
+  "department_numbers": [
+    "21L",
+    "WGS"
+  ],
+  "extra_course_numbers": "WGS.514",
+  "primary_course_number": "21L.460",
+  "course_image_thumbnail": {
+    "content": "262c9697-f383-cd7b-0368-cf0d0929da69",
+    "website": "21l-460-medieval-literature-medieval-women-writers-spring-2004"
+  },
+  "hide_download_original": true,
+  "learning_resource_types": [
+    "Presentation Assignments",
+    "Written Assignments"
+  ],
+  "site_uid": "e7045c4b-d164-4a9c-903a-01d26fcc4b42",
+  "site_short_id": "21l.460-spring-2004",
+  "site_url_path": "courses/21l-460-medieval-literature-medieval-women-writers-spring-2004",
+  "title": "Course Metadata"
+}
